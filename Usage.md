@@ -1,4 +1,3 @@
-# Usage
 Here is the basic usage of the tool:
 ```
 usage: supertruder.py [-h] [-u URL] [-p PAYLOAD] [-P DISTANT_PAYLOAD] [-R REGEXPAYLOAD]
